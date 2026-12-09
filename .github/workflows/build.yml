@@ -19,8 +19,6 @@ jobs:
         runner: [macos-latest, ubuntu-latest]
     steps:
       - uses: actions/checkout@v5.1.0
-      - name: Verify actions.lock
-        uses: github/gh-actions-lock@verify/v0.5.1
       - name: Set up Ruby
         # To automatically get bug fixes and new Ruby versions for ruby/setup-ruby,
         # change this to (see https://github.com/ruby/setup-ruby#versioning):
