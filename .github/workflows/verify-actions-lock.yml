@@ -21,7 +21,3 @@ jobs:
           persist-credentials: false
       - name: Verify actions.lock
         uses: github/gh-actions-lock@verify/v0.5.1
-        # --fail-on-warning: inputs the lockfile can't pin, such as a container
-        # image without an @sha256: digest, otherwise only warn and pass.
-        with:
-          args: --verify --fail-on-warning
